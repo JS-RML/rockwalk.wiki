@@ -8,6 +8,6 @@ Here is the approach you can take when contributing
 6. After making changes, publish and push the **branch**. Now the changes can be observed on your online forked repository. [Check this link](https://help.github.com/en/articles/pushing-commits-to-a-remote-repository).
 7. Finally, create a [pull request](https://help.github.com/en/articles/creating-a-pull-request) to merge your **branch** with this repository.
 
-
+[Git cheat sheet here.](https://github.github.com/training-kit/downloads/github-git-cheat-sheet.pdf)
 
 I'll be adding missing details in time as I familiarize with the process myself. Please keep an eye.
