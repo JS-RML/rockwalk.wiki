@@ -1,0 +1,1 @@
+In the package `rockwalk_kinematics`, we estimate the pose of the object (position + orientation) using an on-board IMU, assuming that the object rolls without slipping like a **falling rolling disk**.
