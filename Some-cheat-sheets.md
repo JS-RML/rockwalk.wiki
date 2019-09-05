@@ -1,0 +1,2 @@
+* [NumPy](http://www2.ece.ohio-state.edu/~zhang/RoboticsClass/docs/MISC/numpy_cheat_sheet.pdf)
+* [Matplotlib](http://www2.ece.ohio-state.edu/~zhang/RoboticsClass/docs/MISC/Python_Matplotlib_Cheat_Sheet.pdf)
